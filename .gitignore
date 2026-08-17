@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# ML / data artifacts
+runs/
+*.pt
+*.onnx
+wandb/
+data/raw/**/*.jpg
+data/raw/**/*.png
+data/raw/**/*.mp4
+!data/raw/**/.gitkeep
+!data/**/.gitkeep
+
+# Calibration outputs (keep structure, ignore generated matrices in dev)
+data/calibration/*.npy
+!data/calibration/.gitkeep
+
+# Logs
+*.log
